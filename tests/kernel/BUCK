@@ -1,0 +1,8 @@
+[
+    cxx_test(
+        name = name,
+        srcs = ["//:source[{}]".format(name)],
+        deps = ["//tests:support"],
+    )
+    for name in ["nop", "sq-full", "sq-full-cpp", "sq-space_left", "cq-ready", "cq-peek-batch"]
+]

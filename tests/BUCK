@@ -1,0 +1,20 @@
+cxx_test(
+    name = "smoke",
+    srcs = ["consumer.cc"],
+    deps = ["//:uring"],
+)
+
+prebuilt_cxx_library(
+    name = "support",
+    header_only = True,
+    header_dirs = ["//:source[test]"],
+    exported_deps = ["//:internal", "//:uring"],
+    exported_preprocessor_flags = ["-DLIBURING_BUILD_TEST"],
+    visibility = ["//tests/kernel:"],
+)
+
+cxx_test(
+    name = "version",
+    srcs = ["//:source[version]"],
+    deps = [":support"],
+)

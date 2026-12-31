@@ -7,4 +7,4 @@ public_header: src/include/liburing.h
 sha256: 6120bdc3e5ee45ac05a55016355524c2532c3de9f62b945132b723ddf0d7604a
 strip_prefix: liburing-liburing-2.16
 url: https://codeload.github.com/axboe/liburing/tar.gz/refs/tags/liburing-2.16
-version: 2.16.0.1
+version: 2.16.0.2

@@ -35,6 +35,10 @@ cat > BUCK <<'BUCK'
 BUCK
 "$root/buck2" mod resolve
 "$root/buck2" mod check
+"$root/buck2" mod inspect dep --targets > targets
+diff -u - targets <<'TARGETS'
+dep//:uring
+TARGETS
 args=(-c "cxx.compiler=$compiler" -j "${JOBS:-8}")
 "$root/buck2" test //:static //:shared "${args[@]}"
 # Check the library itself. The C++ probe has its own runtime dependencies.

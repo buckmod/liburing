@@ -12,7 +12,7 @@ For a checkout under `vendor/liburing`, add this entry to the root
 "liburing": local("vendor/liburing", package = "buckmod/liburing"),
 ```
 
-To install from the Registry, use `./buckmod add buckmod/liburing@2.16.0.1 --yes`.
+To install from the Registry, use `./buckmod add buckmod/liburing@2.16.0.2 --yes`.
 The first three version fields represent upstream 2.16 with a zero patch.
 
 ## Boost.Asio
